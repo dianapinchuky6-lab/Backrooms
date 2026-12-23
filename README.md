@@ -85,4 +85,4 @@ Because the project loads external 3D models (`.glb`), modern browsers require i
 1. **Clone the repository:**
    ```bash
    git https://github.com/dianapinchuky6-lab/Backrooms
-   cd backrooms-poolrooms
+   cd backrooms
