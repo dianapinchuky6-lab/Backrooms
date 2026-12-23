@@ -86,3 +86,8 @@ Because the project loads external 3D models (`.glb`), modern browsers require i
    ```bash
    git https://github.com/dianapinchuky6-lab/Backrooms
    cd backrooms
+2. **Start a local server:**
+  ```bash
+Using VS Code: Right-click index.html and choose "Open with Live Server".
+npx serve .
+Navigate to http://localhost:5500 (or the port shown in your terminal).
